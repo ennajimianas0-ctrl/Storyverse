@@ -1,0 +1,6 @@
+{
+  "name": "Storyverse",
+  "description": "Premium multi-language full-stack novel reading and writing platform with immersive readers, author panels, administrative controls, and AI-powered recommendations, summaries, and translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
